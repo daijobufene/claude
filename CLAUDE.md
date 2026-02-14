@@ -1,52 +1,52 @@
 # CLAUDE.md
 
-## Project Overview
+## プロジェクト概要
 
-This is a documentation repository containing strategic business guidance for deploying Claude Code within organizations. The content is written in **Japanese (日本語)** and targets executive / management audiences considering organizational adoption of AI-assisted software development.
+本リポジトリは、組織における Claude Code 導入に向けた**ビジネス戦略ドキュメント**を格納するドキュメント専用リポジトリである。コンテンツはすべて**日本語**で記述されており、AI支援開発の組織的導入を検討する経営者・マネジメント層を主な読者として想定している。
 
-The repository is **not** a software project — it contains no source code, build systems, dependencies, or tests.
+本リポジトリはソフトウェアプロジェクトでは**ない** — ソースコード、ビルドシステム、依存関係、テストは一切含まれていない。
 
-## Repository Structure
+## リポジトリ構成
 
 ```
 /
-├── CLAUDE.md                             # This file — guidance for AI assistants
-└── claude-code-business-strategy.md      # Main strategic document (Japanese)
+├── CLAUDE.md                             # 本ファイル — AIアシスタント向けガイド
+└── claude-code-business-strategy.md      # メインの戦略ドキュメント
 ```
 
-### Key File
+### 主要ファイル
 
-- **`claude-code-business-strategy.md`** — Comprehensive strategy document covering ROI analysis, six adoption domains (productivity, quality/security, legacy modernization, testing, knowledge management, DevOps), a three-phase rollout roadmap, risk management, KPIs, and competitive advantage.
+- **`claude-code-business-strategy.md`** — ROI分析、6つの活用領域（生産性・品質/セキュリティ・レガシーモダナイゼーション・テスト・ナレッジマネジメント・DevOps）、3段階の導入ロードマップ、リスク管理、KPI設計、競合優位性の構築方針を網羅した包括的な戦略ドキュメント。
 
-## Content Conventions
+## コンテンツ規約
 
-- **Language**: All content is written in Japanese. New documentation or edits should maintain Japanese unless explicitly instructed otherwise.
-- **Format**: GitHub-flavored Markdown with structured headings, tables, and code blocks.
-- **Style**: Business/executive tone — clear, structured, and actionable. Avoid overly technical jargon; frame things in terms of organizational impact.
-- **Structure pattern**: The strategy document follows a consulting-style structure:
-  1. Executive summary
-  2. ROI / business case
-  3. Use case domains with concrete examples
-  4. Phased implementation roadmap
-  5. Risk/mitigation matrix (table format)
-  6. KPI framework
-  7. Competitive positioning
-  8. Quick-win action items
-  9. Summary / conclusion
+- **言語**: すべてのコンテンツは日本語で記述する。明示的に指示されない限り、新規作成・編集時も日本語を維持すること。
+- **フォーマット**: GitHub Flavored Markdown（構造化された見出し、テーブル、コードブロックを使用）。
+- **文体**: ビジネス・経営者向けのトーン — 明確、構造的、実行可能な内容。過度に技術的な表現を避け、組織へのインパクトを軸に記述する。
+- **構成パターン**: 戦略ドキュメントはコンサルティングスタイルの構成に従う:
+  1. エグゼクティブサマリー
+  2. ROI / ビジネスケース
+  3. 具体的な活用領域とユースケース
+  4. 段階的な導入ロードマップ
+  5. リスク・対策マトリクス（テーブル形式）
+  6. KPIフレームワーク
+  7. 競合優位性のポジショニング
+  8. クイックウィン施策
+  9. まとめ
 
-## Development Workflow
+## 開発ワークフロー
 
-- **No build, lint, or test commands** — this is a pure documentation repository.
-- **No package manager** — no `package.json`, `requirements.txt`, or similar.
-- **No CI/CD pipelines** configured.
+- **ビルド・リント・テストコマンドは不要** — 純粋なドキュメントリポジトリである。
+- **パッケージマネージャーなし** — `package.json`、`requirements.txt` 等は存在しない。
+- **CI/CDパイプラインは未構成**。
 
-### Git Conventions
+### Git 規約
 
-- **Default branch**: `master`
-- **Commit messages**: Written in Japanese, structured as a short title line followed by a blank line and bullet-point details explaining what was covered.
-- **Author**: Commits are authored as `Claude <noreply@anthropic.com>`.
+- **デフォルトブランチ**: `master`
+- **コミットメッセージ**: 日本語で記述し、短いタイトル行の後に空行を挟み、箇条書きで変更内容の詳細を記載する。
+- **著者**: `Claude <noreply@anthropic.com>` でコミットする。
 
-Example commit message style:
+コミットメッセージの例:
 ```
 Claude Code ビジネス活用戦略ドキュメントを作成
 
@@ -57,12 +57,12 @@ Claude Code ビジネス活用戦略ドキュメントを作成
 - リスクと対策、KPI設計、競合優位性の構築方針
 ```
 
-## Guidelines for AI Assistants
+## AIアシスタント向けガイドライン
 
-1. **Preserve the Japanese language** — do not translate existing content to English unless asked.
-2. **Maintain the executive/strategic tone** — this is not a technical README; it's a management-oriented strategy document.
-3. **Use Markdown tables** for comparisons, risk matrices, and metric summaries.
-4. **Follow the established section numbering** (1–7 plus summary) when adding content.
-5. **Keep formatting consistent** — use `---` horizontal rules between major sections, bold for emphasis on key terms, and fenced code blocks for examples.
-6. **No code changes needed** — there is no source code to modify. Contributions are documentation edits only.
-7. **When adding new sections**, place them logically within the existing structure or append before the summary (まとめ) section.
+1. **日本語を維持する** — 明示的に依頼されない限り、既存コンテンツを英語に翻訳しないこと。
+2. **経営・戦略的なトーンを保つ** — 技術的なREADMEではなく、マネジメント向けの戦略ドキュメントであることを意識する。
+3. **Markdownテーブルを活用する** — 比較、リスクマトリクス、指標のまとめにはテーブルを使用する。
+4. **既存のセクション番号体系に従う** — セクション1〜7＋まとめの構成を維持する。
+5. **フォーマットの一貫性を保つ** — 主要セクション間には `---` 水平線を使用し、重要な用語には太字を適用し、例示にはコードブロックを使用する。
+6. **コード変更は不要** — 修正対象のソースコードは存在しない。貢献はドキュメント編集のみ。
+7. **新規セクション追加時** — 既存の構成に論理的に配置するか、まとめセクションの前に挿入する。
