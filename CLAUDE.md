@@ -68,7 +68,7 @@
 | GitHub | 準備中 | タスク管理・Issue・コード管理 | gh CLI のインストール・認証が必要 |
 | Notion | 準備中 | ドキュメント・DB管理 | Internal Integration Token が必要 |
 | Playwright | 準備中 | Web自動化・リサーチ・スクレイピング | MCP設定で利用可能 |
-| Circle Back | 調査中 | CRM・コンタクト管理 | MCP対応状況を確認中 |
+| CircleBack | 設定済み | MTGノート・文字起こし・アクションアイテム自動取得 | MCP接続済み（OAuth認証、`.mcp.json`） |
 
 ## 注意事項
 
