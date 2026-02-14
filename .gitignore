@@ -1,0 +1,33 @@
+# 機密情報
+.env
+.env.*
+*.key
+*.pem
+credentials/
+secrets/
+**/credentials.json
+**/token.json
+**/client_secret*.json
+
+# クライアント機密情報
+02_clients/active/**/confidential/
+02_clients/archive/**/confidential/
+
+# APIキー・トークン
+*.token
+*.secret
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node modules（MCP関連）
+node_modules/
+
+# 一時ファイル
+tmp/
+*.tmp
+*.bak
