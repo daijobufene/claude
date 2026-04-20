@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"],
+      "description": "ブラウザ自動操作・E2Eテスト (Microsoft公式)"
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "description": "ライブラリの最新ドキュメント自動注入 (Upstash)"
+    },
+    "figma": {
+      "command": "npx",
+      "args": ["-y", "figma-developer-mcp", "--stdio"],
+      "env": {
+        "FIGMA_API_KEY": "<YOUR_FIGMA_API_KEY>"
+      },
+      "description": "Figmaデザインデータの読み込み (Framelink/GLips)"
+    },
+    "sentry": {
+      "command": "npx",
+      "args": ["-y", "@sentry/mcp-server"],
+      "env": {
+        "SENTRY_ACCESS_TOKEN": "<YOUR_SENTRY_TOKEN>"
+      },
+      "description": "エラー監視・バグトリアージ (Sentry公式)"
+    },
+    "google-analytics": {
+      "command": "pipx",
+      "args": ["run", "analytics-mcp"],
+      "description": "GA4アクセス解析データ取得 (Google公式)"
+    }
+  }
+}
